@@ -46,7 +46,7 @@ describe("로그인 테스트", () => {
         username: "wrong@email.com",
         password: "wrongPassword",
       })
-      .reply(400);
+      .reply(400, { msg: "로그인에 실패했습니다." });
 
     const emailInput = screen.getByLabelText("이메일");
     const passwordInput = screen.getByLabelText("비밀번호");
