@@ -8,7 +8,8 @@
     "build": "tsc && vite build",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "unit-test": "jest --watchAll"
+    "unit-test": "jest --watchAll",
+    "cypress": "npm run start & npx cypress open"
   },
   "dependencies": {
     "@babel/runtime": "^7.22.6",
@@ -35,12 +36,14 @@
     "@testing-library/jest-dom": "^6.6.4",
     "@testing-library/react": "^14.3.1",
     "@testing-library/user-event": "^14.5.1",
+    "@types/cypress": "^1.1.6",
     "@types/jest": "^30.0.0",
     "@types/react": "^18.0.37",
     "@types/react-dom": "^18.0.11",
     "@typescript-eslint/eslint-plugin": "^5.59.0",
     "@typescript-eslint/parser": "^5.59.0",
     "@vitejs/plugin-react": "^4.0.0",
+    "cypress": "^14.5.3",
     "eslint": "^8.38.0",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.3.4",
