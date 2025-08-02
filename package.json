@@ -9,7 +9,9 @@
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
     "unit-test": "jest --watchAll",
-    "cypress": "npm run start & npx cypress open"
+    "cypress": "npm run start & npx cypress open",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "dependencies": {
     "@babel/runtime": "^7.22.6",
@@ -32,6 +34,12 @@
     "@babel/preset-env": "^7.22.9",
     "@babel/preset-react": "^7.22.5",
     "@babel/preset-typescript": "^7.22.5",
+    "@chromatic-com/storybook": "^4.0.1",
+    "@storybook/addon-a11y": "^9.1.0",
+    "@storybook/addon-docs": "^9.1.0",
+    "@storybook/addon-onboarding": "^9.1.0",
+    "@storybook/addon-vitest": "^9.1.0",
+    "@storybook/react-vite": "^9.1.0",
     "@testing-library/dom": "^9.3.4",
     "@testing-library/jest-dom": "^6.6.4",
     "@testing-library/react": "^14.3.1",
@@ -43,19 +51,25 @@
     "@typescript-eslint/eslint-plugin": "^5.59.0",
     "@typescript-eslint/parser": "^5.59.0",
     "@vitejs/plugin-react": "^4.0.0",
+    "@vitest/browser": "^3.2.4",
+    "@vitest/coverage-v8": "^3.2.4",
     "cypress": "^14.5.3",
     "eslint": "^8.38.0",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-react-refresh": "^0.3.4",
+    "eslint-plugin-storybook": "^9.1.0",
     "identity-obj-proxy": "^3.0.0",
     "jest": "^30.0.5",
     "jest-environment-jsdom": "^30.0.5",
     "nock": "^13.5.6",
+    "playwright": "^1.54.2",
     "start-server-and-test": "^2.0.2",
+    "storybook": "^9.1.0",
     "ts-jest": "^29.4.0",
     "ts-node": "^10.9.2",
     "typescript": "^5.0.2",
-    "vite": "^4.3.9"
+    "vite": "^5.4.19",
+    "vitest": "^3.2.4"
   },
   "packageManager": "yarn@4.0.0"
 }
